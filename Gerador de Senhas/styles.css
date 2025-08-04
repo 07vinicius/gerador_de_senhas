@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: white;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+#titulo {
+    color: black;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+#container_senha {
+    width: 400px;
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 18px;
+}
+
+#senha {
+    font-size: 20px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    padding: 8px 18px;
+    transition: color .5s;
+}
+
+#senha:hover {
+     color: #cd61f8;
+}
+
+#itens_senha {
+    width: 400px;
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 18px;
+}
+
+.itens {
+    display: flex;
+    gap: 14px;
+}
+
+#gerar {
+    background-color: #cd61f8;
+    border: none;
+    margin-top: 12px;
+    padding: 10px 0px;
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color .5s;
+}
+
+#gerar:hover {
+    background-color: #451c96;
+}
